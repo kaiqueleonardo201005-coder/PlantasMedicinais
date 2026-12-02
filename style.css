@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Orbitron:wght@800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Orbitron:wght@800;900&family=Playfair+Display:ital,wght@0,800;0,900;1,800&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -178,7 +179,7 @@ footer p {
 }
 
 footer p::before {
-    content: "🜲";
+    content: "🌿";
     position: absolute;
     left: 50%;
     top: -16px;
@@ -233,8 +234,85 @@ footer p::before {
     }
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Orbitron:wght@800;900&display=swap');
+/* --- FONTE 1 (Padrão da turma) --- */
+.cabecalho-planta span.fonte-1 {
+    display: inline-block;
+    position: relative;
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 17px;
+    color: #1f5c33;
+    letter-spacing: 1px;
+    margin-left: 6px;
+    text-shadow: 0 2px 6px rgba(35, 107, 59, 0.25);
+}
 
+.cabecalho-planta span.fonte-1::before {
+    content: "🌿";
+    font-size: 13px;
+    position: absolute;
+    left: -10px;
+    top: -6px;
+    transform: rotate(-30deg);
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+.cabecalho-planta span.fonte-1::after {
+    content: "🍃";
+    font-size: 12px;
+    position: absolute;
+    right: -12px;
+    bottom: -4px;
+    transform: rotate(35deg);
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+/* --- FONTE 6 (20% da turma) --- */
+.cabecalho-planta span.fonte-6 {
+    display: inline-block;
+    position: relative;
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 17px;
+    color: #9c6615;
+    letter-spacing: 1px;
+    margin-left: 10px;
+    text-shadow:
+        0 0 4px rgba(255, 173, 66, 0.4),
+        0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.cabecalho-planta span.fonte-6::before {
+    content: "🍂";
+    position: absolute;
+    left: -16px;
+    top: -8px;
+    font-size: 14px;
+    transform: rotate(-25deg);
+    animation: folhaEsquerda 3s ease-in-out infinite;
+}
+
+.cabecalho-planta span.fonte-6::after {
+    content: "🍁";
+    position: absolute;
+    right: -16px;
+    bottom: -6px;
+    font-size: 14px;
+    transform: rotate(25deg);
+    animation: folhaDireita 3.5s ease-in-out infinite;
+}
+
+@keyframes folhaEsquerda {
+    0%, 100% { transform: rotate(-25deg) translateY(0); }
+    50% { transform: rotate(-12deg) translateY(-4px); }
+}
+
+@keyframes folhaDireita {
+    0%, 100% { transform: rotate(25deg) translateY(0); }
+    50% { transform: rotate(40deg) translateY(3px); }
+}
+
+/* --- FONTES EXCLUSIVAS: KAIQUE E MATEUS --- */
 .planta[data-aluno="Kaique"] .cabecalho-planta span {
     display: inline-block;
     position: relative;
